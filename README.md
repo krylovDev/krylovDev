@@ -10,7 +10,7 @@
 <a href="https://github.com/vercel/eve"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/eve-logo-white.svg"><img src="./icons/eve-logo-black.svg" alt="eve by Vercel" width="64"></picture></a>&emsp;
 <a href="https://modelcontextprotocol.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/mcp-dark.svg"><img src="./icons/mcp-light.svg" alt="Model Context Protocol (MCP)" width="130"></picture></a>&emsp;
 <a href="https://agentskills.io/">Agent Skills</a>&emsp;
-<a href="https://www.deepseek.com/en/harness/"><img src="./icons/deepseek-harness.svg" width="22" alt="">&nbsp;DeepSeek Harness</a>
+<a href="https://www.deepseek.com/en/harness/"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/deepseek-harness-sidebar-dark.svg"><img src="./icons/deepseek-harness-sidebar-light.svg" width="185" alt="DeepSeek Harness"></picture></a>
 
 <a href="https://platform.openai.com/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/openai-dark.svg"><img src="./icons/openai-light.svg" width="22" alt=""></picture>&nbsp;OpenAI API</a>&emsp;
 <a href="https://platform.claude.com/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/anthropic-dark.svg"><img src="./icons/anthropic-light.svg" width="24" alt=""></picture>&nbsp;Anthropic API</a>&emsp;
