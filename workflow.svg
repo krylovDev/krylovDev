@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="68" viewBox="0 0 480 68">
+  <title>Задача, скилл, инструменты через MCP, проверка результата</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #211831; stroke: #7456a6; }
+      g { fill: #f2eaff; }
+      path { stroke: #bf99ff; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="479" height="67" rx="12" fill="#f5f1ff" stroke="#a38cdb"/>
+  <g fill="#30214e" font-family="system-ui, sans-serif" font-size="19" font-weight="600" text-anchor="middle">
+    <text x="61" y="41">Задача</text>
+    <text x="178" y="41">Скилл</text>
+    <text x="293" y="41">MCP</text>
+    <text x="412" y="41">Проверка</text>
+  </g>
+  <path d="M106 34h26m-6-6 6 6-6 6m97-6h26m-6-6 6 6-6 6m86-6h26m-6-6 6 6-6 6" fill="none" stroke="#7549be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
